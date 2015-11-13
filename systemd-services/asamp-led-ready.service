@@ -1,0 +1,12 @@
+[Unit]
+Description=ASAMP+ Blue (Ready) LED on
+DefaultDependencies=no
+After=shairport-sync.service
+ 
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/asamp-led blue
+
+[Install]
+WantedBy=shairport-sync.service
+
