@@ -1,0 +1,13 @@
+[Unit]
+Description=ASAMP+ Power LED off
+DefaultDependencies=no
+After=local-fs.target
+Before=remote-fs.target
+ 
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/asamp-led red
+ 
+[Install]
+WantedBy=multi-user.target
+
